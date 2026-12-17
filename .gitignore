@@ -1,0 +1,24 @@
+# Local builds and submission drafts
+/uva/java/target/
+/uva/cpp/build/
+/uva/cpp/Debug/
+/uva/cpp/Release/
+*.class
+*.exe
+*.o
+*.obj
+# Local IDE configuration
+.project
+.cproject
+.classpath
+.settings/
+.metadata/
+.idea/
+.vscode/
+bin/
+# Scratch input and operating system files
+input
+data
+.DS_Store
+Thumbs.db
+Desktop.ini
