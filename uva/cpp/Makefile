@@ -1,6 +1,7 @@
 # GNU Make. Each program has its own entry point.
 CXX ?= g++
-CXXFLAGS ?= -std=c++17 -O2 -Wall -Wextra
+CPPFLAGS += -DONLINE_JUDGE
+CXXFLAGS ?= -std=c++11 -O2 -Wall -Wextra
 EXE :=
 ifeq ($(OS),Windows_NT)
 EXE := .exe
@@ -11,6 +12,6 @@ programs := $(patsubst %.cpp,build/%$(EXE),$(sources))
 .PHONY: all
 all: $(programs)
 
-build/%$(EXE): %.cpp
+build/%$(EXE): %.cpp Makefile
 	mkdir -p "$(@D)"
 	$(CXX) $(CPPFLAGS) $(CXXFLAGS) "$<" $(LDFLAGS) $(LDLIBS) -o "$@"

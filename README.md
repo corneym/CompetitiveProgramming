@@ -4,13 +4,13 @@ My UVa Online Judge solutions and work in progress. Each program is self-contain
 
 ## Java
 
-The UVaJava Maven project targets Java 27. From `uva/java`, run `mvn clean verify` for accepted solutions. To compile the development folder separately, run `mvn -Pdevelopment clean compile`. Clean when switching folders. The WA, TLE and Hold folders preserve earlier work outside the default build.
+UVa uses OpenJDK 1.8.0. Both Maven and the submission script target Java 8. Use a JDK whose `javac --help` lists 8 as a supported `--release` value. From `uva/java`, run `mvn clean verify` for accepted solutions. To compile the development folder separately, run `mvn -Pdevelopment clean compile`. Clean when switching folders. The WA, TLE and Hold folders preserve earlier work outside the default build.
 
 Run `bash prepare.sh AC/P00100.java` to create a new submission file under `target/submissions`. The script keeps the original source intact, adds a package-private Main entry point and compiles in an isolated directory. Check [the judge rules](https://onlinejudge.org/index.php?id=15&option=com_content&task=view) and test with sample input before submitting. A local compile cannot confirm acceptance or the compiler version on the judge.
 
 ## C++
 
-Each UVaCpp source has its own main function. From `uva/cpp`, run GNU `make` with a C++17 compiler and a shell that supports `mkdir -p`. Executables go in `build` under their respective status directories.
+Each UVaCpp source has its own main function. From `uva/cpp`, run GNU `make` with a C++11 compiler and a shell that supports `mkdir -p`. Executables go in `build` under their respective status directories. Select C++11 when submitting to UVa. The Makefile enables `ONLINE_JUDGE` locally as well.
 
 ## Initial problem index
 

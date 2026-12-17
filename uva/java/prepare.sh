@@ -36,5 +36,5 @@ if [[ -n "${JAVA_HOME:-}" ]]; then
     if command -v cygpath >/dev/null; then jdk=$(cygpath -u "$jdk"); fi
     if [[ -x "$jdk/bin/javac" || -x "$jdk/bin/javac.exe" ]]; then compiler=$jdk/bin/javac; fi
 fi
-(cd "$work" && "$compiler" -proc:none -encoding UTF-8 -classpath . -sourcepath . Main.java)
+(cd "$work" && "$compiler" --release 8 -Xlint:-options -proc:none -encoding UTF-8 -classpath . -sourcepath . Main.java)
 echo "Compiled standalone submission at $work/Main.java"

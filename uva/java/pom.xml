@@ -9,7 +9,7 @@
     <name>UVaJava</name>
     <description>Self-contained Java solutions for UVa Online Judge.</description>
     <properties>
-        <maven.compiler.release>27</maven.compiler.release>
+        <maven.compiler.release>8</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <solution.folder>AC</solution.folder>
     </properties>
